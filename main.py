@@ -20,7 +20,8 @@ INSURANCE_CONFIG = {
 
 # שימי לב: המנוע של יעל צריך מפתח Cohere! 
 # אם אין לך כרגע, תקבלי שגיאת ERROR בדפדפן - וזה מעולה, כי זה אומר שהמנוע ניסה לעבוד!
-COHERE_API_KEY = "KSFTT77gOw9zMoXH9BRnmZeQABjDmzdVmz98PpqK" 
+COHERE_API_KEY = "הכנס_כאן_מפתח"
+ 
 
 class ScanRequest(BaseModel):
     target_brand: str
